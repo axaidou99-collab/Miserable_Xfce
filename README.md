@@ -17,7 +17,7 @@ A animated Xfce desktop environment with transitions and aesthetics. Everything 
 Get the base setup running in one go!:
 
 ```bash
-bash <(curl -s https://raw.githubusercontent.com/mehedirm6244/Miserable_Xfce/refs/heads/Serenade/scripts/clone.sh)
+bash <(curl -s https://raw.githubusercontent.com/axaidou99-collab/Miserable_Xfce/refs/heads/Serenade/scripts/clone.sh)
 ```
 
 ## Arch only
