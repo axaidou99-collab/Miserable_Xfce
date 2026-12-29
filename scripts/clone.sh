@@ -31,8 +31,6 @@ fi
 REPO_URL="https://github.com/axaidou99-collab/Miserable_Xfce.git"
 REPO_DIR="Miserable_Xfce"
 
-# Remove existing directory
-[ -d "$REPO_DIR" ] && rm -rf "$REPO_DIR"
 
 
 
