@@ -91,7 +91,7 @@ main() {
     
     echo
     echo -e "${GREEN}${BOLD}Base setup is complete!${NC}"
-    echo -e "${YELLOW}Follow the complete guide at: ${CYAN}https://github.com/mehedirm6244/Miserable_Xfce${NC}"
+    echo -e "${YELLOW}Follow the complete guide at: ${CYAN}https://github.com/axaidou99-collab/Miserable_Xfce${NC}"
 }
 
 # Run main function
