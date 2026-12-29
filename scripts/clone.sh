@@ -28,7 +28,7 @@ if ! command -v git &> /dev/null; then
 fi
 
 # Clone repo
-REPO_URL="https://github.com/sHacker927/Miserable_Xfce.git"
+REPO_URL="https://github.com/axaidou99-collab/Miserable_Xfce.git"
 REPO_DIR="Miserable_Xfce"
 
 # Remove existing directory
